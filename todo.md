@@ -7,15 +7,29 @@ Todo :
 - [x] (1) implement loading of image
 - [x] (1) implement drag'n'drop between pages and canvas
 - [ ] (1) implement library construction
-  + [ ] (1) implement gui to select a folder to explore
-  + [ ] (2) implement gui to work on image (from librairy or scanner) and save them
+  + [x] (1) design data structure to index book ans their original files
+  + [ ] (1) implement gui to explores files
+  + [ ] (1) implement gui to add a book via files exploration
+  + [ ] (1) implement gui to select what is shown in library shutter
   + [ ] (1) implement a tool to explore and convert all image of a folder in a reasonable size for the gui
-  + [ ] (4) implement a tool to crop a image of a double page in two image
+    - [x] look for solution
+    - [x] implement the solution
+    - [ ] test and debug
 - [ ] (1) implement montage management
-  + [ ] (1) create data structure to store a montage
-  + [ ] (1) create a list of montages
+  + [ ] (1) design data structure of montage
+  + [ ] (1) index montages with a data structure
+    - [ ] implement
+    - [ ] degug
   + [ ] (2) manage backup/lock system
-- [ ] (2) implement style
+    - [ ] implement
+    - [ ] degug
+- [ ] (2) implement css
+- [ ] (3) implement more action in library construction
+  + [ ] (3) implement gui to work on image (from librairy or scanner) and save them (wait for *implement image resizing and crop in montage* in **implement more action in montage**)
+  + [ ] (4) implement a tool to crop a image of a double page in two image
+    - [x] look for solution
+    - [ ] implement the solution
+    - [ ] test and debug
 - [ ] (2) implement more action in montage
   + [ ] (2) implement post-it in montage
   + [ ] (3) implement image resizing and crop in montage
