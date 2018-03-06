@@ -20,9 +20,6 @@ Todo :
   + [ ] (1) index montages with a data structure
     - [ ] implement
     - [ ] degug
-  + [ ] (2) manage backup/lock system
-    - [ ] implement
-    - [ ] degug
 - [ ] (2) implement css
 - [ ] (3) implement more action in library construction
   + [ ] (3) implement gui to work on image (from librairy or scanner) and save them (wait for *implement image resizing and crop in montage* in **implement more action in montage**)
@@ -30,6 +27,12 @@ Todo :
     - [x] look for solution
     - [ ] implement the solution
     - [ ] test and debug
+- [ ] (3) implement export system for montages
+  + [ ] (3) implement export in png via raphaël
+  + [ ] (4) implement export in tiff with originals files  
+- [ ] (2) implement backup/lock system for montages
+  + [ ] implement
+  + [ ] degug
 - [ ] (2) implement more action in montage
   + [ ] (2) implement post-it in montage
   + [ ] (3) implement image resizing and crop in montage
